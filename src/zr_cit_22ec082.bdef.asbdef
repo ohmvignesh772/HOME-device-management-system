@@ -1,0 +1,48 @@
+managed implementation in class ZBP_R_CIT_22EC082 unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_CIT_22EC082 alias ZrCit22ec082
+persistent table ZCIT_22EC082
+extensible
+draft table ZCIT_22EC082_D
+etag master LocalLastChange
+lock master total etag LastChange
+authorization master( global )
+{
+  field ( mandatory : create )
+   GridID;
+
+  field ( readonly )
+   CreatedBy,
+   ChangedBy,
+   LocalLastChange,
+   LastChange;
+
+  field ( readonly : update )
+   GridID;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZCIT_22EC082 corresponding extensible
+  {
+    GridID = GRID_ID;
+    Location = LOCATION;
+    CapacityKw = CAPACITY_KW;
+    InstalledOn = INSTALLED_ON;
+    CreatedBy = CREATED_BY;
+    ChangedBy = CHANGED_BY;
+    LocalLastChange = LOCAL_LAST_CHANGE;
+    LastChange = LAST_CHANGE;
+  }
+
+}

@@ -1,0 +1,128 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'GridID'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'GridID'
+annotate view ZC_CIT_22EC082 with
+{
+  @EndUserText.label: 'GridID'
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'GridID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'GridID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  GridID;
+  
+  @EndUserText.label: 'Location'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Location'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Location'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Location;
+  
+  @EndUserText.label: 'CapacityKw'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'CapacityKw'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'CapacityKw'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  CapacityKw;
+  
+  @EndUserText.label: 'InstalledOn'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'InstalledOn'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'InstalledOn'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  InstalledOn;
+  
+  @UI.identification: [ {
+    position: 50 
+  } ]
+  @UI.lineItem: [ {
+    position: 50 
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  CreatedBy;
+  
+  @UI.identification: [ {
+    position: 60 
+  } ]
+  @UI.lineItem: [ {
+    position: 60 
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  ChangedBy;
+  
+  @UI.identification: [ {
+    position: 70 
+  } ]
+  @UI.lineItem: [ {
+    position: 70 
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  LocalLastChange;
+  
+  @UI.identification: [ {
+    position: 80 
+  } ]
+  @UI.lineItem: [ {
+    position: 80 
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  LastChange;
+  
+  @EndUserText.label: '_BaseEntity'
+  @UI.identification: [ {
+    position: 90 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.lineItem: [ {
+    position: 90 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  _BaseEntity;
+}
